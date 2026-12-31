@@ -15,6 +15,7 @@ Arcade FPGA cores for the [Game Bub](https://docs.gamebub.net/) handheld. **[Vis
 | [Williams Multicore](Williams/) | 20 | 1.0.0 | [Core ZIP](https://github.com/bazset/GameBub_BAZSET/raw/refs/heads/main/Williams/Williams_GameBub.zip) - [ROM Builder](https://github.com/bazset/GameBub_BAZSET/raw/refs/heads/main/Williams/BAZSET_Williams_GameBub_ROM_Builder.exe) |
 | [Konami Scramble](Konami_Scramble/) | 22 | 1.0.0 | [Core ZIP](https://github.com/bazset/GameBub_BAZSET/raw/refs/heads/main/Konami_Scramble/KonamiScramble_GameBub.zip) - [ROM Builder](https://github.com/bazset/GameBub_BAZSET/raw/refs/heads/main/Konami_Scramble/BAZSET_KonamiScramble_GameBub_ROM_Builder.exe) |
 | [Sega System 16](Sega_System_16/) | 39 | 1.0.0 | [Core ZIP](https://github.com/bazset/GameBub_BAZSET/raw/refs/heads/main/Sega_System_16/SegaSystem16_GameBub.zip) - [ROM Builder](https://github.com/bazset/GameBub_BAZSET/raw/refs/heads/main/Sega_System_16/BAZSET_SegaSystem16_GameBub_ROM_Builder.exe) |
+| [Namco System 1](Namco_System_1/) | 26 | 1.0.0 | [Core ZIP](https://github.com/bazset/GameBub_BAZSET/raw/refs/heads/main/Namco_System_1/NamcoSystem1_GameBub.zip) - [ROM Builder](https://github.com/bazset/GameBub_BAZSET/raw/refs/heads/main/Namco_System_1/BAZSET_NamcoSystem1_GameBub_ROM_Builder.exe) |
 
 No game ROMs are included or accepted. Use the ROM Builder with your own arcade archives.
 

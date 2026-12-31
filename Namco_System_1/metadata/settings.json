@@ -1,0 +1,259 @@
+{
+  "settings": [
+    {
+      "id": 0,
+      "label": "Reset",
+      "address": "0x10000000",
+      "type": "action",
+      "value": "0x1"
+    },
+    {
+      "id": 1,
+      "label": "Vertical games",
+      "address": "0x10000004",
+      "type": "list",
+      "default": "0x0",
+      "items": [
+        {
+          "label": "Upright",
+          "value": "0x0"
+        },
+        {
+          "label": "Sideways, turned left",
+          "value": "0x1"
+        },
+        {
+          "label": "Sideways, turned right",
+          "value": "0x2"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "label": "Volume",
+      "address": "0x10000008",
+      "type": "list",
+      "default": "0x0",
+      "items": [
+        {
+          "label": "Normal",
+          "value": "0x0"
+        },
+        {
+          "label": "2x",
+          "value": "0x1"
+        },
+        {
+          "label": "4x",
+          "value": "0x2"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "label": "Button 1",
+      "address": "0x10000010",
+      "type": "list",
+      "default": "0x0",
+      "items": [
+        {
+          "label": "A",
+          "value": "0x0"
+        },
+        {
+          "label": "B",
+          "value": "0x1"
+        },
+        {
+          "label": "X",
+          "value": "0x2"
+        },
+        {
+          "label": "Y",
+          "value": "0x3"
+        },
+        {
+          "label": "R",
+          "value": "0x4"
+        },
+        {
+          "label": "L",
+          "value": "0x5"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "label": "Button 2",
+      "address": "0x10000014",
+      "type": "list",
+      "default": "0x1",
+      "items": [
+        {
+          "label": "A",
+          "value": "0x0"
+        },
+        {
+          "label": "B",
+          "value": "0x1"
+        },
+        {
+          "label": "X",
+          "value": "0x2"
+        },
+        {
+          "label": "Y",
+          "value": "0x3"
+        },
+        {
+          "label": "R",
+          "value": "0x4"
+        },
+        {
+          "label": "L",
+          "value": "0x5"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "label": "Button 3",
+      "address": "0x10000018",
+      "type": "list",
+      "default": "0x2",
+      "items": [
+        {
+          "label": "A",
+          "value": "0x0"
+        },
+        {
+          "label": "B",
+          "value": "0x1"
+        },
+        {
+          "label": "X",
+          "value": "0x2"
+        },
+        {
+          "label": "Y",
+          "value": "0x3"
+        },
+        {
+          "label": "R",
+          "value": "0x4"
+        },
+        {
+          "label": "L",
+          "value": "0x5"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "label": "Button 4",
+      "address": "0x1000001c",
+      "type": "list",
+      "default": "0x3",
+      "items": [
+        {
+          "label": "A",
+          "value": "0x0"
+        },
+        {
+          "label": "B",
+          "value": "0x1"
+        },
+        {
+          "label": "X",
+          "value": "0x2"
+        },
+        {
+          "label": "Y",
+          "value": "0x3"
+        },
+        {
+          "label": "R",
+          "value": "0x4"
+        },
+        {
+          "label": "L",
+          "value": "0x5"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "label": "Button 5",
+      "address": "0x10000020",
+      "type": "list",
+      "default": "0x5",
+      "items": [
+        {
+          "label": "A",
+          "value": "0x0"
+        },
+        {
+          "label": "B",
+          "value": "0x1"
+        },
+        {
+          "label": "X",
+          "value": "0x2"
+        },
+        {
+          "label": "Y",
+          "value": "0x3"
+        },
+        {
+          "label": "R",
+          "value": "0x4"
+        },
+        {
+          "label": "L",
+          "value": "0x5"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "label": "2P start",
+      "address": "0x10000024",
+      "type": "list",
+      "default": "0x4",
+      "items": [
+        {
+          "label": "A",
+          "value": "0x0"
+        },
+        {
+          "label": "B",
+          "value": "0x1"
+        },
+        {
+          "label": "X",
+          "value": "0x2"
+        },
+        {
+          "label": "Y",
+          "value": "0x3"
+        },
+        {
+          "label": "R",
+          "value": "0x4"
+        },
+        {
+          "label": "L",
+          "value": "0x5"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "label": "Service mode",
+      "address": "0x1000002C",
+      "type": "checkbox",
+      "default": "0x0",
+      "value": "0x1"
+    }
+  ]
+}

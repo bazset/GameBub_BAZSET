@@ -1,0 +1,10 @@
+{
+ "core": "bazset.NamcoSystem1",
+ "version": "1.0.0",
+ "date": "2026-12-31",
+ "target": "gamebub_rev4",
+ "zip_sha256": "8c291e9090bc2320f47967ce8a1f6f118e099542c5a6e56648fd502ae521b5ef",
+ "bitstream_sha256": "c9fdecb70879f10cf8e674680236c8afe5df7fac99590ce19445c37363902fcd",
+ "builder_sha256": "84adbae9a0afeb1d496beab403d37c66d5d1681a84c42749b225096d0dddac83",
+ "rom_free": true
+}

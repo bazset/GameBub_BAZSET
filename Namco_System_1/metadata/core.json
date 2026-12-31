@@ -1,0 +1,17 @@
+{
+  "min_firmware": "1.1.0",
+  "metadata": {
+    "id": "bazset.NamcoSystem1",
+    "name": "Namco System 1 Multicore",
+    "author": "bazset",
+    "version": "1.0.0",
+    "url": "https://github.com/bazset/GameBub_BAZSET/tree/main/Namco_System_1",
+    "description": "Pac-Mania, Galaga 88, Rolling Thunder, Splatterhouse and more Namco System 1 and System 86 games. Core by RodimusFVC, Game Bub port by BAZSET."
+  },
+  "bitstreams": [
+    {
+      "target": "gamebub_rev4",
+      "filename": "namcos1-rev4.bit"
+    }
+  ]
+}
