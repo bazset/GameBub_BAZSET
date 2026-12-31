@@ -1,0 +1,17 @@
+{
+  "min_firmware": "1.1.0",
+  "metadata": {
+    "id": "bazset.SegaSystem16",
+    "name": "Sega System 16 Multicore",
+    "author": "bazset",
+    "version": "1.0.0",
+    "url": "https://github.com/bazset/GameBub_BAZSET/tree/main/Sega_System_16",
+    "description": "Golden Axe, Altered Beast, Shinobi and more Sega System 16A/16B arcade games. Core by RodimusFVC, Game Bub port by BAZSET."
+  },
+  "bitstreams": [
+    {
+      "target": "gamebub_rev4",
+      "filename": "segas16-rev4.bit"
+    }
+  ]
+}

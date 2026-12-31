@@ -1,0 +1,10 @@
+{
+ "core": "bazset.SegaSystem16",
+ "version": "1.0.0",
+ "date": "2026-12-31",
+ "target": "gamebub_rev4",
+ "zip_sha256": "be2feb6dd681350063ffc8ef34704fb603e16626a89b2c8121c06b6364c7dbf8",
+ "bitstream_sha256": "fda96664094226285ca5219f28b41a425aa3c0cf511139e88d75ebdaed8bfeb1",
+ "builder_sha256": "92bf6527ad5ef79440601237627a1d00e596df02d29c23adb6ac3403bcc80733",
+ "rom_free": true
+}
