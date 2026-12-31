@@ -1,0 +1,17 @@
+{
+  "min_firmware": "1.1.0",
+  "metadata": {
+    "id": "bazset.Atari68K",
+    "name": "Atari 68K Multicore",
+    "author": "bazset",
+    "version": "1.0.0",
+    "url": "https://github.com/bazset/GameBub_BAZSET/tree/main/Atari_68K",
+    "description": "Food Fight, Gauntlet, Marble Madness, Klax, Road Blasters and more Atari 68000 games. Core by RodimusFVC, Game Bub port by BAZSET."
+  },
+  "bitstreams": [
+    {
+      "target": "gamebub_rev4",
+      "filename": "atari68k-rev4.bit"
+    }
+  ]
+}

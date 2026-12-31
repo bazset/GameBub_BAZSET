@@ -1,0 +1,10 @@
+{
+ "core": "bazset.Atari68K",
+ "version": "1.0.0",
+ "date": "2026-12-31",
+ "target": "gamebub_rev4",
+ "zip_sha256": "d356404b90a3c9fe99d2e561887fbc2a54b3454f4c62863cf258e299fc124e92",
+ "bitstream_sha256": "80053a2eae567293f2e88aaced0fa191f912a84a863a91ba17e91f836d21b410",
+ "builder_sha256": "1ae0b81a53ab1d203e53016e5d61f07829f651955bfeb25461fefd62b32c5f23",
+ "rom_free": true
+}
