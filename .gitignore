@@ -1,0 +1,6 @@
+*.rom
+*.zip
+*.exe
+roms/
+__pycache__/
+*.log

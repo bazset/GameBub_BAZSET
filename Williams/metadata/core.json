@@ -1,0 +1,17 @@
+{
+  "min_firmware": "1.1.0",
+  "metadata": {
+    "id": "bazset.Williams",
+    "name": "Williams Multicore",
+    "author": "bazset",
+    "version": "1.0.0",
+    "url": "https://github.com/bazset/GameBub_BAZSET/tree/main/Williams",
+    "description": "Defender, Joust, Robotron, Sinistar and more: 20 Williams arcade games. Core by RodimusFVC, Game Bub port by BAZSET."
+  },
+  "bitstreams": [
+    {
+      "target": "gamebub_rev4",
+      "filename": "williams-rev4.bit"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+<div align="center">
+
+<img src="docs/assets/bazset-logo-transparent.png" width="90" alt="BAZSET">
+
+# BAZSET Game Bub Collection
+
+Arcade FPGA cores for the [Game Bub](https://docs.gamebub.net/) handheld. **[Visit the project page](https://bazset.github.io/GameBub_BAZSET/)**
+
+<a href="Williams/"><img src="Williams/artwork/marquee-color.jpg" alt="Williams Multicore" width="700"></a>
+
+</div>
+
+| Core | Games | Version | Download |
+|---|---|---|---|
+| [Williams Multicore](Williams/) | 20 | 1.0.0 | [Core ZIP](https://github.com/bazset/GameBub_BAZSET/raw/refs/heads/main/Williams/Williams_GameBub.zip) - [ROM Builder](https://github.com/bazset/GameBub_BAZSET/raw/refs/heads/main/Williams/BAZSET_Williams_GameBub_ROM_Builder.exe) |
+
+No game ROMs are included or accepted. Use the ROM Builder with your own arcade archives.
+
+[Core Workshop](https://bazset.github.io/workshop.html) - [Pocket cores](https://github.com/bazset/OpenFPGA_BAZSET) - [Patreon](https://www.patreon.com/c/bazset)
+
+**Support RodimusFVC**, whose arcade core work is used here: [Ko-fi](https://ko-fi.com/rodimusfvc).
