@@ -1,6 +1,7 @@
-# Verification, 1.0.0
+# Verification, 1.1.0
 
-- Owner-tested on a Game Bub rev4. Not every game was individually verified.
-- Timing met: worst slack +0.159 ns, no failing endpoints.
-- ROM Builder: all 20 outputs match the tested ROM files by SHA-256.
-- Main CPU netlist from Vivado checked against its source in lockstep simulation.
+- Owner-tested on a Game Bub rev4, including autofire. Not every game was individually verified.
+- This is the owner-tested build with only the framework hash stamped into the bitstream header.
+- Timing met: worst slack +0.238 ns, no failing endpoints.
+- Autofire: panel and all seven speeds checked in simulation.
+- No ROM changes since 1.0.0.

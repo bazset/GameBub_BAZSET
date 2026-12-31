@@ -1,6 +1,29 @@
 {
   "files": [
-    {"id": 0, "label": "Game ROM", "extensions": ["rom"], "user_selected": true, "optional": false,
-     "read_only": true, "address": "0x00000000", "exact_size": "0x98000"}
+    {
+      "id": 0,
+      "label": "Game ROM",
+      "extensions": [
+        "rom"
+      ],
+      "user_selected": true,
+      "optional": false,
+      "read_only": true,
+      "address": "0x00000000",
+      "exact_size": "0x98000"
+    },
+    {
+      "id": 1,
+      "label": "Game options",
+      "extensions": [
+        "cfg"
+      ],
+      "dependent_on_0": true,
+      "user_selected": false,
+      "optional": true,
+      "initialize": true,
+      "address": "0x20000000",
+      "exact_size": "0x4"
+    }
   ]
 }

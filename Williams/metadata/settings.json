@@ -29,6 +29,20 @@
       ]
     },
     {
+      "id": 12,
+      "label": "Flip screen (this game)",
+      "address": "0x10000034",
+      "type": "action",
+      "value": "0x1"
+    },
+    {
+      "id": 13,
+      "label": "Autofire setup",
+      "address": "0x10000038",
+      "type": "action",
+      "value": "0x1"
+    },
+    {
       "id": 2,
       "label": "Volume",
       "address": "0x10000008",

@@ -1,10 +1,10 @@
 {
  "core": "bazset.Williams",
- "version": "1.0.0",
+ "version": "1.1.0",
  "date": "2026-12-31",
  "target": "gamebub_rev4",
- "zip_sha256": "3b6bbbcd26f0ec699bb543951d9361458db737a8d2ef5e1700202ac3e1de133e",
- "bitstream_sha256": "953646565928ab2badf097ca01ab1d0a9be5fb3cb90c3100d77890ae613ef5df",
+ "zip_sha256": "3644402795a6ba137ed0ae1934f934afb872b0db66ac4f0b4d93672eae26ec2b",
+ "bitstream_sha256": "dcdd6004d197094437b0e7a74d5fb94665f7c418adbd2191f769e6ec75425ef1",
  "builder_sha256": "be5fefbc6a8de646f54fdf20241f65896021a00e48f07f8796190a4891f435e1",
  "rom_free": true
 }

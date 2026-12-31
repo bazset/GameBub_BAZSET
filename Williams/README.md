@@ -10,7 +10,7 @@
 
 **Williams 6809 arcade hardware - GAME BUB**
 
-![PLATFORM](https://img.shields.io/badge/PLATFORM-Game_Bub_rev4-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge) ![CORE](https://img.shields.io/badge/CORE-1.0.0-555?style=for-the-badge)
+![PLATFORM](https://img.shields.io/badge/PLATFORM-Game_Bub_rev4-555?style=for-the-badge) ![STATUS](https://img.shields.io/badge/STATUS-RELEASED-16a34a?style=for-the-badge) ![CORE](https://img.shields.io/badge/CORE-1.1.0-555?style=for-the-badge)
 
 [![Download core](https://img.shields.io/badge/DOWNLOAD-CORE_ZIP-233336?style=for-the-badge)](https://github.com/bazset/GameBub_BAZSET/raw/refs/heads/main/Williams/Williams_GameBub.zip) [![ROM Builder](https://img.shields.io/badge/DOWNLOAD-Windows_ROM_Builder-233336?style=for-the-badge)](https://github.com/bazset/GameBub_BAZSET/raw/refs/heads/main/Williams/BAZSET_Williams_GameBub_ROM_Builder.exe)
 
@@ -48,10 +48,20 @@ No game ROMs are included.
 |---|---|
 | Reset | Restarts the game |
 | Vertical games | Upright, or hold the Game Bub sideways turned left or right (the d-pad turns with it) |
+| Flip screen (this game) | Turns the picture 180 degrees, saved for that ROM |
+| Autofire setup | Close the menu, then press A, B, X, Y, L or R to turn autofire on or off for it, Left / Right for speed (5 to 30 per second), Start to finish. Saved for that ROM |
 | Volume | Normal, 2x or 4x |
 | Button 1 to 6 | Choose which of A, B, X, Y, R, L does each job |
-| Service: Advance / Auto Up | The arcade operator menu, for difficulty, lives and other options |
+| Service: Advance / Auto Up | The arcade operator menu, for difficulty, lives and other options. On Lotto Fun, Auto Up is the memory protect switch: leave it off |
 | Reset high scores | Clears the high score table |
+
+## New in 1.1.0
+
+- Autofire on any button, with adjustable speed, saved per ROM.
+- Flip screen setting, saved per ROM.
+- Play Ball and Jin are the right way up.
+- Lotto Fun starts without the memory protect message.
+- Existing SD card: copy the new core ZIP over the old one. Your ROM files stay as they are.
 
 ## Screenshots
 

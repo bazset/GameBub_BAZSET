@@ -15,3 +15,9 @@ Avoid mixing whole-word and part-word writes to one register in a clocked block:
 ## Menu settings and rotation
 - A core's in-game menu comes from settings.json next to core.json (max 16: list, checkbox, action). bf_gb_host passes writes at 0x1000_00xx out on reg_we/reg_a/reg_d.
 - Vertical games need patches/framework-video-rotation.patch (from alanswx/framework, CERN-OHL-S) applied to framework/.
+
+## Autofire (standard on every Game Bub core)
+
+`bf_gb_autofire.sv` + `bf_gb_host.sv`. One settings.json action at 0x10000038 ('Autofire setup') opens an on-screen panel:
+A/B/X/Y/R/L toggle, left/right speed, Start done. Saved per ROM in `.cfg` (files.json entry with `dependent_on_0`,
+`initialize`, address 0x20000000, 4 bytes). ce_pix must be at least 4 clocks apart. Wiring: WILLIAMS_GAMEBUB/rtl/williams_gb.sv.

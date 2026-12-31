@@ -1,4 +1,4 @@
-Williams Multicore for Game Bub, 1.0.0
+Williams Multicore for Game Bub, 1.1.0
 Public release with permission from RodimusFVC, confirmed by BAZSET. Game Bub port: BAZSET.
 Built on the Game Bub core framework by Eli Lipsitz (CERN-OHL-S-2.0, https://github.com/gamebub/framework),
 with the video rotation change by Alan Steremberg (https://github.com/alanswx/framework).

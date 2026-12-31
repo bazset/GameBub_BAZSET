@@ -34,7 +34,9 @@ module williams_gb #(parameter int DISPLAY_DIVIDER = 40) (
 
     wire        ld_we, loaded, running, focus, ld_stall;
     wire [24:0] ld_a;
-    wire        reg_we;
+    wire        reg_we, opt_flip, af_faster, af_slower, af_block;
+    wire  [5:0] af_mask, af_toggle, btn_af;
+    wire  [2:0] af_rate;
     wire  [7:0] reg_a;
     wire [31:0] reg_d;
     wire  [7:0] ld_d;
@@ -46,7 +48,7 @@ module williams_gb #(parameter int DISPLAY_DIVIDER = 40) (
         .host_commandHost_done(host_commandHost_done), .host_commandHost_error(host_commandHost_error),
         .ld_we(ld_we), .ld_a(ld_a), .ld_d(ld_d), .ld_stall(ld_stall),
         .reg_we(reg_we), .reg_a(reg_a), .reg_d(reg_d),
-        .loaded(loaded), .running(running), .focus(focus));
+        .opt_flip(opt_flip), .af_mask(af_mask), .af_rate(af_rate), .af_toggle(af_toggle), .af_faster(af_faster), .af_slower(af_slower), .loaded(loaded), .running(running), .focus(focus));
 
     wire [18:0] main_pa;
     wire  [7:0] main_q;
@@ -92,14 +94,13 @@ module williams_gb #(parameter int DISPLAY_DIVIDER = 40) (
     wire game_vertical, game_cw;
     wire sideways = game_vertical && grip != 2'd0;
     always_ff @(posedge clock)
-        videoTransform_rotation <= !game_vertical ? 2'd0 :
+        videoTransform_rotation <= ( !game_vertical ? 2'd0 :
                                    grip == 2'd0   ? (game_cw ? 2'd1 : 2'd3) :
-                                   (grip == 2'd1) ^ game_cw ? 2'd0 : 2'd2;
+                                   (grip == 2'd1) ^ game_cw ? 2'd0 : 2'd2) + {opt_flip, 1'b0};   // flip = +180;
 
     wire bu = input_buttons_up,   bd = input_buttons_down;
     wire bl = input_buttons_left, br = input_buttons_right;
-    wire [7:0] btn = {2'b00, input_buttons_l, input_buttons_r, input_buttons_y, input_buttons_x,
-                      input_buttons_b, input_buttons_a};
+    wire [7:0] btn = {2'b00, btn_af};                   // A,B,X,Y,R,L with autofire applied
 
     // same bit order as the Pocket pad word, so the game-side mapping is unchanged
     reg [31:0] k1 = '0;
@@ -117,20 +118,33 @@ module williams_gb #(parameter int DISPLAY_DIVIDER = 40) (
     end
 
     wire ce_pix, hs, vs, hbl, vbl, pause_cpu;
+    wire [31:0] k1_af;                                  // pad word, blank while the autofire panel is open
+    wire  [7:0] ro, go, bo;                             // picture with the autofire banner
     wire [7:0] r, g, b;
     wire [4:0] pad;
     wire signed [15:0] al, ar;
     williams_core core (
         .clk_sys(clock), .run(!reset && clocks_locked && loaded && running && t_reset == 0), .in_menu(!focus),
-        .ld_we(ld_we), .ld_a(ld_a), .ld_d(ld_d), .k1(k1), .k2(32'd0),
+        .ld_we(ld_we), .ld_a(ld_a), .ld_d(ld_d), .k1(k1_af), .k2(32'd0),
         .main_pa(main_pa), .main_q(main_q), .rom_miss(rom_miss),
         .ce_pix(ce_pix), .video_hs(hs), .video_vs(vs), .video_hblank(hbl), .video_vblank(vbl),
         .video_r(r), .video_g(g), .video_b(b), .audio_l(al), .audio_r(ar),
         .pause_cpu(pause_cpu), .video_pad(pad),
         .game_vertical(game_vertical), .game_cw(game_cw));
 
+    assign k1_af = af_block ? {k1[31:16], 16'd0} : k1;
+    bf_gb_autofire autofire (
+        .clk(clock), .ce_pix(ce_pix), .hblank(hbl), .vblank(vbl), .focus(focus),
+        .running(loaded && running), .open_req(reg_we && reg_a == 8'h38),
+        .btn({input_buttons_l, input_buttons_r, input_buttons_y, input_buttons_x, input_buttons_b, input_buttons_a}),
+        .left(input_buttons_left), .right(input_buttons_right), .up(input_buttons_up), .down(input_buttons_down),
+        .start(input_buttons_start), .mask(af_mask), .rate(af_rate), .toggle(af_toggle),
+        .faster(af_faster), .slower(af_slower), .fired(btn_af), .block(af_block),
+        .upright((!game_vertical ? 2'd0 : game_cw ? 2'd1 : 2'd3) + {opt_flip, 1'b0}),
+        .r(r), .g(g), .b(b), .out_r(ro), .out_g(go), .out_b(bo));
+
     bf_gb_video #(.BPC(3)) video (
-        .clk(clock), .ce_pix(ce_pix), .hblank(hbl), .vblank(vbl), .r(r), .g(g), .b(b), .pad(pad),
+        .clk(clock), .ce_pix(ce_pix), .hblank(hbl), .vblank(vbl), .r(ro), .g(go), .b(bo), .pad(pad),
         .out_r(video_data_r), .out_g(video_data_g), .out_b(video_data_b),
         .out_de(video_dataEnable), .out_hblank(video_hblank), .out_vblank(video_vblank));
 
@@ -140,6 +154,8 @@ module williams_gb #(parameter int DISPLAY_DIVIDER = 40) (
         w = 18'(s) <<< g;
         louder = w > 18'sd32767 ? 16'sh7FFF : w < -18'sd32768 ? 16'sh8000 : w[15:0];
     endfunction
-    assign audio_left  = pause_cpu ? 16'sd0 : louder(al, gain);
-    assign audio_right = pause_cpu ? 16'sd0 : louder(ar, gain);
+    always_ff @(posedge clock) begin                   // registered for timing
+        audio_left  <= pause_cpu ? 16'sd0 : louder(al, gain);
+        audio_right <= pause_cpu ? 16'sd0 : louder(ar, gain);
+    end
 endmodule

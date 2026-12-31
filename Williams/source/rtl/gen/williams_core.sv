@@ -72,8 +72,8 @@ wire joust2    = (game_var == 8'd20);
 wire gen2      = (game_var >= 8'd12 && game_var <= 8'd14) || joust2;
 // black pixels each side to centre in 316: Jin 316, Defender and others 292, second generation 276
 assign game_vertical = game_vert;
-assign game_cw = game_var == 8'd9;   // Jin turns clockwise, the others anticlockwise
-assign video_pad = joust2 ? 5'd0 : gen2 ? 5'd20 : game_var == 8'd9 ? 5'd0 : 5'd12;
+assign game_cw = game_var == 8'd8;   // Jin turns clockwise, the others anticlockwise
+assign video_pad = joust2 ? 5'd0 : gen2 ? 5'd20 : game_var == 8'd8 ? 5'd0 : 5'd12;
 reg [15:0] rst_cnt = 0;
 reg        reset = 1;
 always @(posedge clk_sys) begin
