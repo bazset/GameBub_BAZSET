@@ -13,6 +13,7 @@ Arcade FPGA cores for the [Game Bub](https://docs.gamebub.net/) handheld. **[Vis
 | Core | Games | Version | Download |
 |---|---|---|---|
 | [Williams Multicore](Williams/) | 20 | 1.0.0 | [Core ZIP](https://github.com/bazset/GameBub_BAZSET/raw/refs/heads/main/Williams/Williams_GameBub.zip) - [ROM Builder](https://github.com/bazset/GameBub_BAZSET/raw/refs/heads/main/Williams/BAZSET_Williams_GameBub_ROM_Builder.exe) |
+| [Konami Scramble](Konami_Scramble/) | 22 | 1.0.0 | [Core ZIP](https://github.com/bazset/GameBub_BAZSET/raw/refs/heads/main/Konami_Scramble/KonamiScramble_GameBub.zip) - [ROM Builder](https://github.com/bazset/GameBub_BAZSET/raw/refs/heads/main/Konami_Scramble/BAZSET_KonamiScramble_GameBub_ROM_Builder.exe) |
 
 No game ROMs are included or accepted. Use the ROM Builder with your own arcade archives.
 

@@ -1,0 +1,17 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+USE ieee.numeric_std.all;
+ENTITY MULT18X18 IS
+	PORT
+	(
+		A		: IN STD_LOGIC_VECTOR (17 DOWNTO 0);
+		B		: IN STD_LOGIC_VECTOR (17 DOWNTO 0);
+		P		: OUT STD_LOGIC_VECTOR (35 DOWNTO 0)
+	);
+END MULT18X18;
+
+
+ARCHITECTURE SYN OF MULT18X18 IS
+BEGIN
+  P <= std_logic_vector(signed(A) * signed(B));
+END SYN;

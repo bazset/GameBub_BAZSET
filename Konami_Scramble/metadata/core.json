@@ -1,0 +1,17 @@
+{
+  "min_firmware": "1.1.0",
+  "metadata": {
+    "id": "bazset.Scramble",
+    "name": "Konami Scramble Multicore",
+    "author": "bazset",
+    "version": "1.0.0",
+    "url": "https://github.com/bazset/GameBub_BAZSET/tree/main/Konami_Scramble",
+    "description": "Scramble, Super Cobra, Frogger, Amidar and more Konami arcade games. Game Bub port by BAZSET."
+  },
+  "bitstreams": [
+    {
+      "target": "gamebub_rev4",
+      "filename": "scramble-rev4.bit"
+    }
+  ]
+}
