@@ -93,26 +93,26 @@ Split sets also need their parent archive.
 
 | Game | Year | MAME archives | Output |
 |---|---|---|---|
-| Alien Arena | 1985 | alienar.zip | alienar.rom |
-| Blaster | 1983 | blaster.zip | blaster.rom |
-| Bubbles | 1982 | bubbles.zip | bubbles.rom |
-| Colony 7 | 1981 | colony7.zip | colony7.rom |
-| Conquest | 1982 | conquest.zip | conquest.rom |
-| Defender | 1980 | defender.zip | defender.rom |
-| Inferno | 1984 | inferno.zip | inferno.rom |
-| Jin | 1982 | jin.zip | jin.rom |
-| Joust 2 - Survival Of The Fittest | 1986 | joust2.zip | joust2.rom |
-| Joust | 1982 | joust.zip | joust.rom |
-| Lotto Fun | 1987 | lottofun.zip | lottofun.rom |
-| Mayday | 1980 | mayday.zip | mayday.rom |
-| Mystic Marathon | 1983 | mysticm.zip | mysticm.rom |
-| PlayBall | 1983 | playball.zip | playball.rom |
-| Robotron 2084 | 1982 | robotron.zip | robotron.rom |
-| Sinistar | 1982 | sinistar.zip | sinistar.rom |
-| Speed Ball | 1985 | spdball.zip | spdball.rom |
-| Splat | 1982 | splat.zip | splat.rom |
-| Stargate | 1981 | stargate.zip | stargate.rom |
-| Turkey Shoot | 1984 | tshoot.zip | tshoot.rom |
+| Alien Arena | 1985 | alienar.zip | Alien Arena.rom |
+| Blaster | 1983 | blaster.zip | Blaster.rom |
+| Bubbles | 1982 | bubbles.zip | Bubbles.rom |
+| Colony 7 | 1981 | colony7.zip | Colony 7.rom |
+| Conquest | 1982 | conquest.zip | Conquest.rom |
+| Defender | 1980 | defender.zip | Defender.rom |
+| Inferno | 1984 | inferno.zip | Inferno.rom |
+| Jin | 1982 | jin.zip | Jin.rom |
+| Joust 2 - Survival Of The Fittest | 1986 | joust2.zip | Joust 2 - Survival Of The Fittest.rom |
+| Joust | 1982 | joust.zip | Joust.rom |
+| Lotto Fun | 1987 | lottofun.zip | Lotto Fun.rom |
+| Mayday | 1980 | mayday.zip | Mayday.rom |
+| Mystic Marathon | 1983 | mysticm.zip | Mystic Marathon.rom |
+| PlayBall | 1983 | playball.zip | PlayBall.rom |
+| Robotron 2084 | 1982 | robotron.zip | Robotron 2084.rom |
+| Sinistar | 1982 | sinistar.zip | Sinistar.rom |
+| Speed Ball | 1985 | spdball.zip | Speed Ball.rom |
+| Splat | 1982 | splat.zip | Splat.rom |
+| Stargate | 1981 | stargate.zip | Stargate.rom |
+| Turkey Shoot | 1984 | tshoot.zip | Turkey Shoot.rom |
 
 ## Credits
 
