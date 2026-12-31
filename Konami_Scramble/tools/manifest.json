@@ -7,7 +7,7 @@
  "variants": [
   {
    "title": "Agent Super Bond (Super Cobra conversion, not encrypted)",
-   "output": "superbona.rom",
+   "output": "Agent Super Bond (Super Cobra conversion, not encrypted).rom",
    "archives": [
     "superbon.zip",
     "superbona.zip"
@@ -18,7 +18,7 @@
   },
   {
    "title": "Amidar (Scramble)",
-   "output": "amidars.rom",
+   "output": "Amidar (Scramble).rom",
    "archives": [
     "amidar.zip",
     "amidars.zip"
@@ -29,7 +29,7 @@
   },
   {
    "title": "Anteater",
-   "output": "anteater.rom",
+   "output": "Anteater.rom",
    "archives": [
     "anteater.zip"
    ],
@@ -39,7 +39,7 @@
   },
   {
    "title": "Armored Car",
-   "output": "armorcar.rom",
+   "output": "Armored Car.rom",
    "archives": [
     "armorcar.zip"
    ],
@@ -49,7 +49,7 @@
   },
   {
    "title": "Battle of Atlantis",
-   "output": "atlantis2.rom",
+   "output": "Battle of Atlantis.rom",
    "archives": [
     "atlantis.zip",
     "atlantis2.zip"
@@ -60,7 +60,7 @@
   },
   {
    "title": "Calipso",
-   "output": "calipso.rom",
+   "output": "Calipso.rom",
    "archives": [
     "calipso.zip"
    ],
@@ -70,7 +70,7 @@
   },
   {
    "title": "Cavelon",
-   "output": "cavelon.rom",
+   "output": "Cavelon.rom",
    "archives": [
     "cavelon.zip"
    ],
@@ -80,7 +80,7 @@
   },
   {
    "title": "Dark Planet",
-   "output": "darkplnt.rom",
+   "output": "Dark Planet.rom",
    "archives": [
     "darkplnt.zip"
    ],
@@ -90,7 +90,7 @@
   },
   {
    "title": "Frogger (Konami Bugfixed)",
-   "output": "frogger.rom",
+   "output": "Frogger (Konami Bugfixed).rom",
    "archives": [
     "frogger.zip",
     "froggers2.zip"
@@ -101,7 +101,7 @@
   },
   {
    "title": "Lost Tomb",
-   "output": "losttomb.rom",
+   "output": "Lost Tomb.rom",
    "archives": [
     "losttomb.zip"
    ],
@@ -111,7 +111,7 @@
   },
   {
    "title": "Mars",
-   "output": "mars.rom",
+   "output": "Mars.rom",
    "archives": [
     "mars.zip"
    ],
@@ -121,7 +121,7 @@
   },
   {
    "title": "Mighty Monkey (Scramble Hardware) [bl]",
-   "output": "mimonscr.rom",
+   "output": "Mighty Monkey (Scramble Hardware) [bl].rom",
    "archives": [
     "mimonkey.zip"
    ],
@@ -131,7 +131,7 @@
   },
   {
    "title": "Minefield",
-   "output": "minefld.rom",
+   "output": "Minefield.rom",
    "archives": [
     "minefld.zip"
    ],
@@ -141,7 +141,7 @@
   },
   {
    "title": "Moon War",
-   "output": "moonwar.rom",
+   "output": "Moon War.rom",
    "archives": [
     "moonwar.zip"
    ],
@@ -151,7 +151,7 @@
   },
   {
    "title": "Rescue",
-   "output": "rescue.rom",
+   "output": "Rescue.rom",
    "archives": [
     "rescue.zip"
    ],
@@ -161,7 +161,7 @@
   },
   {
    "title": "Scramble (Stern, Set 1)",
-   "output": "scramble.rom",
+   "output": "Scramble (Stern, Set 1).rom",
    "archives": [
     "scramble.zip",
     "scrambles.zip"
@@ -172,7 +172,7 @@
   },
   {
    "title": "Speed Coin",
-   "output": "spdcoin.rom",
+   "output": "Speed Coin.rom",
    "archives": [
     "spdcoin.zip"
    ],
@@ -182,7 +182,7 @@
   },
   {
    "title": "Strategy X",
-   "output": "stratgyx.rom",
+   "output": "Strategy X.rom",
    "archives": [
     "stratgyx.zip"
    ],
@@ -192,7 +192,7 @@
   },
   {
    "title": "Super Cobra",
-   "output": "scobra.rom",
+   "output": "Super Cobra.rom",
    "archives": [
     "scobra.zip"
    ],
@@ -202,7 +202,7 @@
   },
   {
    "title": "Tazz-Mania (Set 1)",
-   "output": "tazmania.rom",
+   "output": "Tazz-Mania (Set 1).rom",
    "archives": [
     "tazmania.zip"
    ],
@@ -212,7 +212,7 @@
   },
   {
    "title": "The End",
-   "output": "theend.rom",
+   "output": "The End.rom",
    "archives": [
     "theend.zip"
    ],
@@ -222,7 +222,7 @@
   },
   {
    "title": "Turtles",
-   "output": "turtles.rom",
+   "output": "Turtles.rom",
    "archives": [
     "turtles.zip"
    ],

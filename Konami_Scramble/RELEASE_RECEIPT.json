@@ -5,6 +5,6 @@
  "target": "gamebub_rev4",
  "zip_sha256": "6d5fc355441a75c2b516f428656ef7674940334ebb0c583fb36cfb63f55e1520",
  "bitstream_sha256": "fafdd762eba84dfe652721f11267b7b430881d2f19b10e1d9dc7088a30455e8e",
- "builder_sha256": "fa5d773bc1c2b515191eb0dffa84eb568ea3ab50fc67977e2fa4830327098a4e",
+ "builder_sha256": "448951fe111406a4f82976afaf38d48f4760ff66b486d9acc055a9dcccacff13",
  "rom_free": true
 }

@@ -50,28 +50,28 @@ Split sets also need their parent archive.
 
 | Game | MAME archives | Output |
 |---|---|---|
-| Agent Super Bond (Super Cobra conversion, not encrypted) | superbon.zip, superbona.zip | superbona.rom |
-| Amidar (Scramble) | amidar.zip, amidars.zip | amidars.rom |
-| Anteater | anteater.zip | anteater.rom |
-| Armored Car | armorcar.zip | armorcar.rom |
-| Battle of Atlantis | atlantis.zip, atlantis2.zip | atlantis2.rom |
-| Calipso | calipso.zip | calipso.rom |
-| Cavelon | cavelon.zip | cavelon.rom |
-| Dark Planet | darkplnt.zip | darkplnt.rom |
-| Frogger (Konami Bugfixed) | frogger.zip, froggers2.zip | frogger.rom |
-| Lost Tomb | losttomb.zip | losttomb.rom |
-| Mars | mars.zip | mars.rom |
-| Mighty Monkey (Scramble Hardware) [bl] | mimonkey.zip | mimonscr.rom |
-| Minefield | minefld.zip | minefld.rom |
-| Moon War | moonwar.zip | moonwar.rom |
-| Rescue | rescue.zip | rescue.rom |
-| Scramble (Stern, Set 1) | scramble.zip, scrambles.zip | scramble.rom |
-| Speed Coin | spdcoin.zip | spdcoin.rom |
-| Strategy X | stratgyx.zip | stratgyx.rom |
-| Super Cobra | scobra.zip | scobra.rom |
-| Tazz-Mania (Set 1) | tazmania.zip | tazmania.rom |
-| The End | theend.zip | theend.rom |
-| Turtles | turtles.zip | turtles.rom |
+| Agent Super Bond (Super Cobra conversion, not encrypted) | superbon.zip, superbona.zip | Agent Super Bond (Super Cobra conversion, not encrypted).rom |
+| Amidar (Scramble) | amidar.zip, amidars.zip | Amidar (Scramble).rom |
+| Anteater | anteater.zip | Anteater.rom |
+| Armored Car | armorcar.zip | Armored Car.rom |
+| Battle of Atlantis | atlantis.zip, atlantis2.zip | Battle of Atlantis.rom |
+| Calipso | calipso.zip | Calipso.rom |
+| Cavelon | cavelon.zip | Cavelon.rom |
+| Dark Planet | darkplnt.zip | Dark Planet.rom |
+| Frogger (Konami Bugfixed) | frogger.zip, froggers2.zip | Frogger (Konami Bugfixed).rom |
+| Lost Tomb | losttomb.zip | Lost Tomb.rom |
+| Mars | mars.zip | Mars.rom |
+| Mighty Monkey (Scramble Hardware) [bl] | mimonkey.zip | Mighty Monkey (Scramble Hardware) [bl].rom |
+| Minefield | minefld.zip | Minefield.rom |
+| Moon War | moonwar.zip | Moon War.rom |
+| Rescue | rescue.zip | Rescue.rom |
+| Scramble (Stern, Set 1) | scramble.zip, scrambles.zip | Scramble (Stern, Set 1).rom |
+| Speed Coin | spdcoin.zip | Speed Coin.rom |
+| Strategy X | stratgyx.zip | Strategy X.rom |
+| Super Cobra | scobra.zip | Super Cobra.rom |
+| Tazz-Mania (Set 1) | tazmania.zip | Tazz-Mania (Set 1).rom |
+| The End | theend.zip | The End.rom |
+| Turtles | turtles.zip | Turtles.rom |
 
 ## Credits
 
