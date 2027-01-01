@@ -1,0 +1,17 @@
+{
+  "min_firmware": "1.1.0",
+  "metadata": {
+    "id": "bazset.CapcomZ80",
+    "name": "Capcom Z80 Multicore",
+    "author": "bazset",
+    "version": "1.0.0",
+    "url": "https://github.com/bazset/GameBub_BAZSET/tree/main/Capcom_Z80",
+    "description": "19 Capcom Z80 arcade games, with native vertical-display support and selectable sideways orientation."
+  },
+  "bitstreams": [
+    {
+      "target": "gamebub_rev4",
+      "filename": "capcomz80-rev4.bit"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+ "core": "bazset.CapcomZ80",
+ "version": "1.0.0",
+ "date": "2027-01-01",
+ "target": "gamebub_rev4",
+ "zip_sha256": "5b22f5eefcdbdfb1a3ee3f6b6cd47492b32d920f18a9319cbca6a673fbe6b0eb",
+ "bitstream_sha256": "9be41155481abaea9f494b64d127feecdcb2f50b981db08b90e60edd30ab04d7",
+ "builder_sha256": "a215154e93b4ed22a269e59f76ccfbb24ed2052810882f3e6632ebf3ff5e8d1d",
+ "rom_free": true,
+ "rom_builder_variants": 85,
+ "primary_rom_builder_verified": 19,
+ "owner_confirmed_t13_test": true
+}

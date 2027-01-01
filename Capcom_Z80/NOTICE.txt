@@ -1,0 +1,11 @@
+Capcom Z80 Multicore for Game Bub
+Copyright (C) 2026 Rodimus — original Capcom Z80 FPGA core.
+Game Bub port and release packaging: BAZSET.
+
+The original Capcom Z80 top-level source carries a permissive MIT-style license notice by Rodimus. The original notice and source are preserved in source/upstream/.
+Reusable Rodimus chip modules retain their individual license files in source/upstream/rtl/rodimus/.
+The Game Bub core framework is distributed under CERN-OHL-S-2.0; its LICENSE is included at source/framework/LICENSE.
+HDMI source license notices are included under source/framework/verilog/hdmi/.
+
+The release ZIP contains only core metadata and bitstream. No arcade ROMs, game data, or memory dumps are included. Users must provide their own legally obtained MAME ROM archives.
+Support the original core author: https://ko-fi.com/rodimusfvc

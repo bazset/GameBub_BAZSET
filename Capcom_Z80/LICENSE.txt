@@ -1,0 +1,1 @@
+See source/framework/LICENSE and source/framework/verilog/hdmi/LICENSE-* for framework licenses. Original Capcom Z80 and chip-module license notices are preserved under source/upstream/.
