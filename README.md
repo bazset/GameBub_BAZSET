@@ -6,8 +6,6 @@
 
 Arcade FPGA cores for the [Game Bub](https://docs.gamebub.net/) handheld. **[Visit the project page](https://bazset.github.io/GameBub_BAZSET/)**
 
-<a href="Williams/"><img src="Williams/artwork/marquee-color.jpg" alt="Williams Multicore" width="700"></a>
-
 </div>
 
 | Core | Games | Version | Download |
