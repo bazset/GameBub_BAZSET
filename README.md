@@ -21,6 +21,8 @@ Arcade FPGA cores for the [Game Bub](https://docs.gamebub.net/) handheld. **[Vis
 
 No game ROMs are included or accepted. Use the ROM Builder with your own arcade archives.
 
+**Release process:** [Building, packaging and submitting BAZSET cores to the Game Bub Core Directory / GemOSUpdater](RELEASE_PROCESS.md).
+
 [Core Workshop](https://bazset.github.io/workshop.html) - [Pocket cores](https://github.com/bazset/OpenFPGA_BAZSET) - [Patreon](https://www.patreon.com/c/bazset)
 
 **Support RodimusFVC**, whose arcade core work is used here: [Ko-fi](https://ko-fi.com/rodimusfvc).
