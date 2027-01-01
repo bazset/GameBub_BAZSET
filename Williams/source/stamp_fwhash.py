@@ -1,8 +1,7 @@
 """Stamp a Xilinx bitstream with the hash calculated by GameBub's framework.
 
-The hash algorithm below mirrors framework/scripts/build_core.py. It deliberately
-fails if the framework checkout is missing or incomplete; never stamps a
-hard-coded or guessed framework identity.
+Mirrors framework/scripts/build_core.py. Fails closed if the framework checkout
+is incomplete; never stamps a hard-coded or guessed framework identity.
 """
 import hashlib
 import pathlib
@@ -33,19 +32,20 @@ def get_framework_hash():
     missing = [rel for rel in required if rel not in present]
     if missing:
         raise SystemExit(
-            "Incomplete GameBub framework at "
-            f"{FRAMEWORK_ROOT}: missing {', '.join(missing)}"
+            f"Incomplete GameBub framework at {FRAMEWORK_ROOT}: "
+            f"missing {', '.join(missing)}"
         )
+
     digest = hashlib.sha256()
     for rel, path in entries:
-        data = path.read_bytes().replace(b"\\r\\n", b"\\n")
-        digest.update(f"{rel}\\0{len(data)}\\0".encode() + data)
+        data = path.read_bytes().replace(b"\r\n", b"\n")
+        digest.update(f"{rel}\0{len(data)}\0".encode() + data)
     return digest.hexdigest()[:12]
 
 
 def stamp(src, dst):
     bitstream = pathlib.Path(src).read_bytes()
-    marker = b"\\x00\\x00\\x01a"
+    marker = b"\x00\x00\x01a"
     index = bitstream.find(marker)
     if index < 0:
         raise SystemExit("Xilinx bitstream design-name tag not found")
@@ -58,19 +58,24 @@ def stamp(src, dst):
     if end > len(bitstream):
         raise SystemExit("Truncated Xilinx bitstream tag")
     tag = bitstream[start:end]
-    if not tag.endswith(b"\\0"):
+    if not tag.endswith(b"\0"):
         raise SystemExit("Malformed Xilinx part tag")
 
-    fields = [field for field in tag[:-1].split(b";")
-              if not field.startswith(b"FwHash=")]
+    fields = [
+        field for field in tag[:-1].split(b";")
+        if not field.startswith(b"FwHash=")
+    ]
     fields.append(("FwHash=" + get_framework_hash()).encode("ascii"))
-    new_tag = b";".join(fields) + b"\\0"
+    new_tag = b";".join(fields) + b"\0"
     if len(new_tag) > 0xFFFF:
         raise SystemExit("Xilinx bitstream metadata is too large")
-    result = (bitstream[:index] + struct.pack(">H", len(new_tag))
-              + new_tag + bitstream[end:])
+    result = (
+        bitstream[:index] + struct.pack(">H", len(new_tag))
+        + new_tag + bitstream[end:]
+    )
     pathlib.Path(dst).write_bytes(result)
-    print("Stamped framework-derived FwHash:", new_tag[:-1].split(b";")[-1].decode())
+    print("Stamped framework-derived FwHash:",
+          new_tag[:-1].split(b";")[-1].decode())
 
 
 if __name__ == "__main__":
