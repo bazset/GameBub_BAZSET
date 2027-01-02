@@ -3,10 +3,22 @@
 Windows desktop utility for installing Game Bub cores and assembling/transferring ROM images from the user's own MAME archives.
 
 ## Packages
-This repository stores the ZIP packages as base64 text parts because the connected GitHub file writer accepts UTF-8 files. To reconstruct either ZIP, concatenate its numbered `.b64.partNN` files in ascending order into one base64 text file, then decode that file to a ZIP (PowerShell: `[IO.File]::WriteAllBytes('package.zip',[Convert]::FromBase64String((Get-Content package.b64 -Raw)))`).
 
-- Source: `BAZSET_GameBub_Builder_Source_v0.8.6.zip.b64.partNN`
-- Windows test build: `BAZSET_GameBub_Builder_Windows_v0.8.6_TEST.zip.b64.partNN`
+The ZIP packages are stored as numbered base64 text parts. To reconstruct a ZIP in PowerShell, run this from the `GameBub_Builder` folder, using the matching prefix:
+
+```powershell
+$prefix = "BAZSET_GameBub_Builder_Windows_v0.8.6_TEST.zip.b64"
+$parts = Get-ChildItem "$prefix.part*" | Sort-Object Name
+$b64 = [string]::Concat(($parts | ForEach-Object { [IO.File]::ReadAllText($_.FullName) }))
+[IO.File]::WriteAllBytes("BAZSET_GameBub_Builder_Windows_v0.8.6_TEST.zip", [Convert]::FromBase64String($b64))
+```
+
+For the source package, use prefix `BAZSET_GameBub_Builder_Source_v0.8.6.zip.b64` and change the output filename accordingly.
+
+- Source package: 8 parts, `BAZSET_GameBub_Builder_Source_v0.8.6.zip.b64.part01` through `part08`.
+- Windows test build: 7 parts, `BAZSET_GameBub_Builder_Windows_v0.8.6_TEST.zip.b64.part01` through `part07`.
+
+Extract the Windows ZIP and run `Start_Builder.bat` or `BAZSET_GameBub_Builder.exe`.
 
 ## Highlights
 - Community core discovery and BAZSET core package support.
