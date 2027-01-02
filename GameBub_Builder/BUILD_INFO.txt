@@ -1,0 +1,5 @@
+BAZSET Game Bub Builder v0.8.6 TEST BUILD
+Executable SHA-256: D9D6D55D7FAD40AAD9A5561ED56B89B656EC6B017E14460EA67A5AE681120D55
+Automated regression suite: 24/24 passed.
+Physical SD acceptance test: NOT YET COMPLETED.
+Full user MAME collection conversion test: NOT YET COMPLETED.
